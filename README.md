@@ -8,7 +8,7 @@ I'm a MSc Cloud Computing student  and a BSc Business IT graduate  with hands-on
 
 A little about my world
 
-Currently exploring: Kubernetes, containerization, cloud-native infrastructure, and distributed systems.
+Currently exploring: Kubernetes, containerization, cloud-native infrastructure, Chaos Engineering and distributed systems.
 
 Background: SRE internship experience, working with AWS, CI/CD, observability, incident troubleshooting, and infrastructure automation.
 
